@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  color: rebeccapurple;
+}
+
+#palavra {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin-bottom: 20px;
+}
+
+#mensagem {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(124, 93, 156);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(178, 137, 219);
+}
+
+#letras button {
+  width: 35px;
+}
